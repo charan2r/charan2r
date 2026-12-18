@@ -1,5 +1,5 @@
 <h1 align="center">Hello There 👋, I'm Charan Romi</h1>
-<h3 align="center">Final Year Software Engineering Undergraduate </h3>
+<h3 align="center">Full-stack Developer </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=charan2r&label=Profile%20views&color=0e75b6&style=flat" alt="charan" /> </p>
 <br>

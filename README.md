@@ -4,6 +4,8 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=charan2r&label=Profile%20views&color=0e75b6&style=flat" alt="charan" /> </p>
 <br>
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=charan2r&theme=0)](https://git-wrapped.com/profiles/charan2r)
+
 ### Trophy Summary
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=charan2r" alt="charan" /></a> </p>
